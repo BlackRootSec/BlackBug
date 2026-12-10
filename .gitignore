@@ -1,0 +1,21 @@
+# Local logs and installation artifacts
+*.log
+logs/
+output/
+results/
+reports/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Archives and temporary files
+*.tar
+*.tar.gz
+*.zip
+*.tmp
+.DS_Store
+Thumbs.db
